@@ -6,7 +6,7 @@
 
 [YML Deployment](https://github.com/CSCI-40500-Fall-2025/Course-Chat/blob/5f325d02d38382ee8ebed04b4b1d3a8b6d9f54a9/.github/workflows/cd.yml)
 
-Deployment only commences when CI passes. It only runs when CI.yml has finished loading shown here:
+Deployment only commences when CI passes, and CI only commences when there has been a push or pull request to main. It only runs when CI.yml has finished loading shown here:
 
 ```yml
 on:
