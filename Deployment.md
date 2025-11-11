@@ -37,9 +37,27 @@ Finally ONLY when frontend and backend finish it creates the deployment to be ad
           environment: production
           environment-url: https://course-chat-frontend.onrender.com
           description: Render deployment
+      - name: Update deployment status (success)
+        if: success()
+        uses: chrnorm/deployment-status@v2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          environment-url: https://course-chat-frontend.onrender.com
+          state: success
+          deployment-id: ${{ steps.deployment.outputs.deployment_id }}
+
+      - name: Update deployment status (failure)
+        if: failure()
+        uses: chrnorm/deployment-status@v2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          environment-url: https://course-chat-frontend.onrender.com
+          state: failure
+          deployment-id: ${{ steps.deployment.outputs.deployment_id }}
 ```
 
 ## Live Link:
+(Might be laggy, since backend spins down after inactivity, which can delay requests by 50 seconds or more.)
 
 [Course Chat](https://course-chat-frontend.onrender.com)
 
