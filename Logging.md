@@ -41,6 +41,9 @@ The logging console we used was Winston's built-in `Console` transport. Each of 
 
 Most logs show up only as you use the controllers, but these default config logs were still shown during the test.
 
+***
+
+
 ### [Link to 'debug' log](https://github.com/CSCI-40500-Fall-2025/Course-Chat/blob/b3837a11c4dbaecc31ab142d137bedf69ff1c68a/backend/config/db.js#L10)
 
 ### [Link to 'error' log](https://github.com/CSCI-40500-Fall-2025/Course-Chat/blob/b3837a11c4dbaecc31ab142d137bedf69ff1c68a/backend/config/db.js#L12)
@@ -49,4 +52,10 @@ Most logs show up only as you use the controllers, but these default config logs
 
 ### [Link to 'info' log](https://github.com/CSCI-40500-Fall-2025/Course-Chat/blob/b3837a11c4dbaecc31ab142d137bedf69ff1c68a/backend/controllers/announcementController.js#L39)
 
+---
 ### Logging console URL will be provided in Brightspace submission (AWS Cloudwatch).
+
+Image Example (Logs as I used the app):
+---
+<img src="https://res.cloudinary.com/dmicnvn4v/image/upload/v1763488087/Screenshot_2025-11-18_at_12.48.04_PM_uh40pl.png" alt="CW Image" width="800"/>
+
