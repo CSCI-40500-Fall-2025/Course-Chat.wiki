@@ -25,3 +25,9 @@ The previous deliverable just used the messages in our DB in order to create a s
 ## Integration
 
 Integration was similar to the previous deliverable. After modifying the prompt to return in a JSON format and additionally return the placeholder, we then added an animation in order to display the message in the input section where users type their message. The only challenges were concerning making the AI output in valid JSON without including backticks (\`) and JSON.
+
+## Permalinks
+
+Prompt: [Link](https://github.com/CSCI-40500-Fall-2025/Course-Chat/blob/35ffc19a0d66062de6250fecece8622af8ff6f05/backend/controllers/mlController.js#L31)
+
+Front-end Integration (Setting NewMessage): [Link](https://github.com/CSCI-40500-Fall-2025/Course-Chat/blob/35ffc19a0d66062de6250fecece8622af8ff6f05/web-frontend/src/pages/CourseChatPage.tsx#L126)
